@@ -1,5 +1,5 @@
 ---
-name: ai-learning-coach
+name: ai-learning-coach-skill
 description: This skill should be used when a user wants to learn a new skill, technology, or subject with AI as a personal tutor and learning-system designer. It operationalizes a six-step closed-loop learning method (learning ladder to resource filtering to 20% core to AI examiner to one-page cheat sheet to Feynman feedback) and a five-stage competency map, and ships ready-to-use prompt templates for each step. Trigger when users say things like "用AI学XX", "怎么学XX技能", "帮我制定学习计划", "AI当我的老师/教练", "tenx learning", or ask to learn/master a topic faster with an AI coach.
 agent_created: true
 ---
