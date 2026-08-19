@@ -39,6 +39,14 @@ Place this repo at `~/.workbuddy/skills/ai-learning-coach/`. In a conversation s
 **As a universal prompt**
 Reference the templates in `references/prompts.md`, or paste the standalone "AI 学习教练系统提示词" into any AI chat to reuse the same method on any assistant.
 
+## Source / Credits
+
+This skill's methodology is based on the Bilibili video **"How to Learn Anything 10x Faster with Claude" (如何用 Claude 以 10 倍速度学习任何东西)**:
+
+▶ https://www.bilibili.com/video/BV1eGTj69EKB/?share_source=copy_web&vd_source=611344375cb0051710bf6a4392b39c67
+
+The video's core thesis: **AI can make you 10x faster — but only if you stop treating it as a search box and start treating it as a "personal teacher + learning system."** The author frames six techniques (learning ladder / resource filtering / core 20% / AI examiner / cheat sheet / Feynman feedback) as one complete closed loop. This skill is an engineering-ready implementation of that method, with an added five-stage competency map and job-seeking adaptations.
+
 ## License
 
 MIT
