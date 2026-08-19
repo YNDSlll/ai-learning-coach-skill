@@ -22,21 +22,54 @@ It turns the following methodology into a standard workflow, and ships copy-read
 ## Structure
 
 ```
-ai-learning-coach/
+ai-learning-coach-skill/
 ├── SKILL.md                # Skill definition: six-step workflow + triggers
 ├── references/
 │   └── prompts.md          # Five-stage definitions + copy-ready prompt templates (Chinese)
 ├── README.md               # Chinese documentation
 ├── README_en.md            # English documentation
-└── ai-learning-coach.zip   # Packaged distribution
+├── LICENSE                 # MIT license
+└── ai-learning-coach-skill.zip   # Packaged distribution
 ```
 
 ## Install & Use
 
-**As a WorkBuddy Skill (recommended)**
+### Option 1: Claude Code (recommended)
+
+Clone this repo, then copy the skill folder into Claude Code's skills directory; it takes effect automatically:
+
+```bash
+git clone https://github.com/YNDSlll/ai-learning-coach-skill.git
+mkdir -p ~/.claude/skills
+cp -r ai-learning-coach-skill ~/.claude/skills/ai-learning-coach
+```
+
+- User-level: `~/.claude/skills/ai-learning-coach/SKILL.md` (available in all projects)
+- Project-level: copy into `.claude/skills/ai-learning-coach/` inside your repo (shared with the team via Git)
+
+In Claude Code, type `/ai-learning-coach` or just describe a task (e.g. "learn TypeScript with AI"), and the skill walks you through the six-step loop.
+
+### Option 2: Codex CLI
+
+This skill is compatible with OpenAI Codex CLI; the skill directory follows the official convention:
+
+```bash
+git clone https://github.com/YNDSlll/ai-learning-coach-skill.git
+mkdir -p ~/.agents/skills
+cp -r ai-learning-coach-skill ~/.agents/skills/ai-learning-coach
+```
+
+- User-level: `~/.agents/skills/ai-learning-coach/`
+- Project-level: copy into `.agents/skills/ai-learning-coach/` inside your repo (committed to Git)
+
+In Codex, describe a task (e.g. "help me build a study plan with AI"); Codex matches and triggers based on the SKILL.md description, or you can invoke it explicitly.
+
+### Option 3: WorkBuddy Skill
+
 Place this repo at `~/.workbuddy/skills/ai-learning-coach/`. In a conversation say "用 AI 学 XX 技能" / "帮我制定学习计划" / "AI 当我的教练" and the skill triggers automatically, walking you through the loop.
 
-**As a universal prompt**
+### Option 4: As a universal prompt
+
 Reference the templates in `references/prompts.md`, or paste the standalone "AI 学习教练系统提示词" into any AI chat to reuse the same method on any assistant.
 
 ## Source / Credits
@@ -49,4 +82,4 @@ The video's core thesis: **AI can make you 10x faster — but only if you stop t
 
 ## License
 
-MIT
+[MIT](LICENSE)

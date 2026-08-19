@@ -22,19 +22,52 @@
 ## 目录结构
 
 ```
-ai-learning-coach/
+ai-learning-coach-skill/
 ├── SKILL.md                # 技能定义：六步闭环工作流 + 触发条件 + 产出清单
 ├── references/
 │   └── prompts.md          # 五阶段定义 + 每步可复制的提示词模板
-└── ai-learning-coach.zip   # 打包分发包（供市场/手动安装）
+├── LICENSE                 # MIT 许可证
+└── ai-learning-coach-skill.zip   # 打包分发包（供市场/手动安装）
 ```
 
 ## 安装与使用
 
-**方式一：作为 WorkBuddy Skill（推荐）**
+### 方式一：Claude Code（推荐）
+
+将本仓库克隆后，把技能目录复制到 Claude Code 的 skills 目录即可自动生效：
+
+```bash
+git clone https://github.com/YNDSlll/ai-learning-coach-skill.git
+mkdir -p ~/.claude/skills
+cp -r ai-learning-coach-skill ~/.claude/skills/ai-learning-coach
+```
+
+- 用户级：`~/.claude/skills/ai-learning-coach/SKILL.md`（所有项目可用）
+- 项目级：复制到仓库内 `.claude/skills/ai-learning-coach/`（随 Git 共享给团队）
+
+在 Claude Code 中输入 `/ai-learning-coach` 或直接描述任务（如「用 AI 学 TypeScript」），技能即按六步闭环带你学习。
+
+### 方式二：Codex CLI
+
+本技能兼容 OpenAI Codex CLI，技能目录遵循官方约定：
+
+```bash
+git clone https://github.com/YNDSlll/ai-learning-coach-skill.git
+mkdir -p ~/.agents/skills
+cp -r ai-learning-coach-skill ~/.agents/skills/ai-learning-coach
+```
+
+- 用户级：`~/.agents/skills/ai-learning-coach/`
+- 项目级：复制到仓库内 `.agents/skills/ai-learning-coach/`（随 Git 提交）
+
+在 Codex 中描述任务（如「帮我用 AI 制定学习计划」），Codex 会依据 SKILL.md 的描述自动匹配并触发；也可显式调用。
+
+### 方式三：WorkBuddy Skill
+
 将本仓库内容放到 `~/.workbuddy/skills/ai-learning-coach/`，在对话中说「用 AI 学 XX 技能」「帮我制定学习计划」「AI 当我的教练」等，Skill 即自动触发，按闭环带你学习。
 
-**方式二：作为通用提示词**
+### 方式四：作为通用提示词
+
 直接参考 `references/prompts.md` 中的模板，或把独立的「AI 学习教练系统提示词」粘贴到任意 AI 对话开头，即可在任何 AI 上复用同一套方法。
 
 ## 方法来源
@@ -54,4 +87,4 @@ ai-learning-coach/
 
 ## License
 
-MIT
+[MIT](LICENSE)
